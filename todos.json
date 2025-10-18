@@ -1,0 +1,26 @@
+[
+ {
+  "Title": "Buy Milk",
+  "Completed": true,
+  "CreatedAt": "2025-10-18T11:01:08.2905444+03:00",
+  "CompletedAt": "2025-10-18T11:01:08.2905444+03:00"
+ },
+ {
+  "Title": "Buy Bread",
+  "Completed": false,
+  "CreatedAt": "2025-10-18T11:01:08.2905444+03:00",
+  "CompletedAt": null
+ },
+ {
+  "Title": "Learn Golang",
+  "Completed": true,
+  "CreatedAt": "2025-10-18T12:31:34.1014081+03:00",
+  "CompletedAt": "2025-10-18T12:32:57.0365773+03:00"
+ },
+ {
+  "Title": "Be a proficient Go developer",
+  "Completed": false,
+  "CreatedAt": "2025-10-18T12:32:13.2582626+03:00",
+  "CompletedAt": null
+ }
+]
